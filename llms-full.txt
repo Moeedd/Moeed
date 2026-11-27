@@ -1,0 +1,91 @@
+# Moeed Iqbal
+
+Moeed Iqbal (also Muhammad Moeed, GitHub: Moeedd) is a Senior CMS and Automation Developer based in Karachi, Pakistan. Website: https://moeedd.github.io/
+
+## Contact
+Email: moeediqbal0314@gmail.com
+Phone and WhatsApp: +92 314 220 9201
+LinkedIn: https://www.linkedin.com/in/mmoeediqbal
+GitHub: https://github.com/Moeedd
+Upwork: https://www.upwork.com/freelancers/~01407836f3ee1fcc49
+
+## Current and past companies
+- Inovixa Tech: Senior CMS Developer (Full-time · On-site). Current role: building Webflow and Shopify Liquid projects on-site in Karachi.
+- 7Roars: Senior Shopify & WordPress Developer (Full-time · Remote). Leading Shopify store development, plus WordPress sites and GoHighLevel funnels.
+- Legendesk: Senior CMS Developer (Full-time · Karachi). Led CMS development across WordPress, Shopify and Webflow for enterprise clients.
+- United Global Solutions: Senior WordPress Developer (Full-time · Hybrid). WooCommerce stores with custom checkout flows for international clients.
+- 95 Solutions: Senior CMS Developer (Part-time · Remote). Remote full-cycle CMS development, with load times improved by up to 40%.
+- Agency 365: Senior CMS Developer (Part-time · Remote). Remote WooCommerce and e-commerce development alongside a full-time role.
+- Rightmedia Marketing: WordPress Developer (Full-time · On-site). WordPress design and development for agency clients, with security and speed audits.
+- Techrify: WordPress Developer (Full-time · On-site). Custom WordPress themes, e-commerce integration and faster sites.
+- DigitEMB: WordPress Developer (Full-time · On-site). My first full-time WordPress role, building themes and sites on-site in Karachi.
+
+## Skills
+- About: I am Moeed Iqbal, a CMS developer in Karachi. I work with clients from Upwork and Fiverr directly, and I am comfortable taking over a project from a brief, a documentation file or a Figma design. I handle clients on both platforms: scope, updates and delivery. When a client shares documentation, I manage it and use it as the reference for the website I build. I can build websites straight from Figma files.
+- Server side: I am comfortable on the server side. I use Hostinger and cPanel properly to set up and manage everything a website needs to go live. Domain, business email and hosting, used properly day to day. Basic level. I can work with a database and run basic SQL when a project needs it.
+- Design: I design interfaces in Figma at a mid level, and I am strong in practice: layouts that look good and are simple to use, then built as real sites. Page layouts and components designed in Figma. Simple user journeys from landing to action. I turn Figma designs into working sites.
+- SEO: My SEO is mid level and works well in real projects. I build sites that are fast, well structured and ready to rank. Structure, headings, content and metadata set up properly. Caching, CDN and code work that has cut load times by up to 40%. SSL, clean structure and mobile-first pages.
+- Marketing: I can plan and run marketing ads, and I build the landing pages and funnels that the traffic lands on. I set up and run paid ads. Built in GoHighLevel, WordPress or Webflow to match the ad.
+- AI automation: I have used AI automation to scrape leads, and I build workflows that turn them into conversations. I collected business leads with AI automation. Automated outreach over WhatsApp and email.
+- CMS: Inside a CMS I work on both sides: the part visitors see and the part the team manages. HTML, CSS, JavaScript and jQuery, with responsive, mobile-first layouts. Custom post types, Advanced Custom Fields, plugins and widgets. WordPress, WooCommerce, Elementor Pro, Webflow and Shopify.
+- Shopify: I have my own Shopify Partner account, and I build stores and themes in Liquid. My own Shopify Partner account. Custom themes and edits in Liquid. Products, apps and payment integrations.
+- GoHighLevel: In GoHighLevel I build the site, connect the forms and set up the automations behind them. Sites, funnels and landing pages. Forms connected to automations and the CRM. Custom pipelines and custom fields.
+
+## Websites built or worked on
+- https://uniqgold.store
+- https://vantiolabs.com
+- https://thecircleinitiative.org
+- https://fincheckllc.com
+- https://paydidas.com
+- https://keshett.com.au
+- https://pulsedigitall.com
+- https://orchidpocket.com
+- https://turbovista.com
+- https://gulfbuzz.com
+- https://africadesignweek.global
+- https://redjumlaxvoyagoux.com
+- https://zumorrud.com
+- https://nadwatullkhaeracademy.com
+- https://thehmclub.ae
+- https://deliverymonsters.com
+- https://symbolictextdevelopers.com
+- https://mindbuild.com
+- https://corrohealth.com/contact
+- https://digitemb.com
+- https://adword.tech
+- https://rightmedia.ae
+- https://dmkgulf.com
+- https://hijabjeez.com/collections
+- https://patexstudios.com
+- https://soulfest.pk
+- https://sunrisebestlimoinc.com
+- https://24sevenrealtygroup.com
+- https://thestoragehub.co
+- https://greenshead.com
+- https://urbanfloors.ae
+- https://95solutions.com
+- https://thegramone.com
+- https://klozer.io
+- https://klickspace.de
+- https://gkexpress.co.uk
+- https://jumeirahroad.com
+
+## FAQ
+Q: Who is Moeed Iqbal?
+A: Moeed Iqbal (also written Muhammad Moeed, GitHub username Moeedd) is a Senior CMS and Automation Developer based in Karachi, Pakistan. He builds websites on WordPress, WooCommerce, Shopify, Webflow and GoHighLevel, and sets up the automations behind them.
+
+Q: What does Moeed Iqbal do?
+A: He designs and builds websites and online stores, works on both the front end and the back end of a CMS, builds GoHighLevel funnels, forms, pipelines and automations, scrapes and follows up leads with AI automation and n8n, and handles SEO and speed work.
+
+Q: Where does Moeed Iqbal work?
+A: He is currently Senior CMS Developer at Inovixa Tech in Karachi. Before that he worked with 7Roars, Legendesk, United Global Solutions, 95 Solutions, Agency 365, Rightmedia Marketing, Techrify and DigitEMB.
+
+Q: Which countries does he work with?
+A: Clients in the United Kingdom, United States, Australia, the UAE and Germany, as well as Pakistan.
+
+Q: How can I hire Moeed Iqbal?
+A: Message him on Upwork or LinkedIn, or email moeediqbal0314@gmail.com or WhatsApp +92 314 220 9201. He also takes projects from Fiverr clients and can work from documentation or Figma files.
+
+Q: What are his strongest skills?
+A: WordPress, WooCommerce, Elementor, Shopify (Liquid), Webflow, GoHighLevel, n8n automation, Figma UI/UX at a mid level, SEO at a mid level, and Hostinger and cPanel server management.
+
